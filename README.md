@@ -1,5 +1,11 @@
 # Video Feed UI Demo
 
+![Stack](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS%20%2F%20JavaScript-0552df?style=flat-square) ![Project type](https://img.shields.io/badge/Project%20type-Video%20layout%20demo-0f3cb0?style=flat-square)
+
+[Prerequisites](#prerequisites) · [Walkthrough](#step-by-step-walkthrough) · [File flow](#how-the-files-fit-together) · [Troubleshooting](#troubleshooting)
+
+---
+
 A static frontend exercise inspired by the layout of a video platform. It is not affiliated with YouTube and does not implement video hosting or user accounts.
 
 Open `index.html` in a browser. `styles.css` holds the presentation, and `index.js` contains browser interactions. Some thumbnails and icons are loaded from external services and may not appear offline.
@@ -21,8 +27,14 @@ A modern browser; an internet connection helps load remote thumbnails and icons.
 
 ## Troubleshooting
 
+<details>
+<summary>Common preview and setup issues</summary>
+
 Some thumbnails are externally hosted. If they fail offline, verify local layout independently of remote images.
+
+</details>
 
 ## Scope and limitations
 
-Static interface exercise; no upload, streaming backend, or login is provided.
+> [!NOTE]
+> Static interface exercise; no upload, streaming backend, or login is provided.
