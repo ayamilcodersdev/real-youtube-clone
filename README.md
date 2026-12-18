@@ -23,6 +23,13 @@ A modern browser; an internet connection helps load remote thumbnails and icons.
 
 ## How the files fit together
 
+| Path | Role |
+| --- | --- |
+| [`index.html`](index.html) | Video feed layout |
+| [`styles.css`](styles.css) | Presentation |
+| [`index.js`](index.js) | Browser behavior |
+| [`profile.png`](profile.png) | Bundled image |
+
 `index.html` defines the UI, `styles.css` lays it out, and `index.js` contains the small browser behavior. `profile.png` is a bundled image.
 
 ## Troubleshooting
